@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/Ayush-7175/lct_001/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/Ayush-7175/lct_001/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/Ayush-7175/lct_001/tree/master/0014-longest-common-prefix) |
+| [0046-permutations](https://github.com/Ayush-7175/lct_001/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/Ayush-7175/lct_001/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Ayush-7175/lct_001/tree/master/0055-jump-game) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Ayush-7175/lct_001/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -317,4 +318,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/Ayush-7175/lct_001/tree/master/0705-design-hashset) |
+## Backtracking
+|  |
+| ------- |
+| [0046-permutations](https://github.com/Ayush-7175/lct_001/tree/master/0046-permutations) |
 <!---LeetCode Topics End-->
