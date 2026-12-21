@@ -326,4 +326,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0046-permutations](https://github.com/Ayush-7175/lct_001/tree/master/0046-permutations) |
+## Database
+|  |
+| ------- |
+| [0197-rising-temperature](https://github.com/Ayush-7175/lct_001/tree/master/0197-rising-temperature) |
 <!---LeetCode Topics End-->
