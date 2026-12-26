@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Ayush-7175/lct_001/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/Ayush-7175/lct_001/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Ayush-7175/lct_001/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/Ayush-7175/lct_001/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Ayush-7175/lct_001/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Ayush-7175/lct_001/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Ayush-7175/lct_001/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -334,4 +335,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0197-rising-temperature](https://github.com/Ayush-7175/lct_001/tree/master/0197-rising-temperature) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Ayush-7175/lct_001/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
